@@ -1,0 +1,49 @@
+{
+    "name": "custom-react-native-popup",
+    "version": "1.0.0",
+    "description": "A customizable React Native popup component with blur effects and toast integration",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "react-native": "src/index.ts",
+    "files": [
+        "dist/",
+        "src/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "prepublish": "npm run build",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-native": ">=0.60.0"
+    },
+    "dependencies": {
+        "@react-native-community/blur": "^4.4.0",
+        "react-native-toast-message": "^2.1.7"
+    },
+    "devDependencies": {
+        "@types/react": "^17.0.0",
+        "@types/react-native": "^0.70.0",
+        "typescript": "^4.9.0"
+    },
+    "keywords": [
+        "react-native",
+        "popup",
+        "modal",
+        "blur",
+        "toast",
+        "overlay"
+    ],
+    "author": "Rohan Gupta",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Ankit62879/custom-react-native-popup.git"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
